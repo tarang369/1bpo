@@ -5,6 +5,7 @@
   --muted: #62574b;
   --accent: #c45f2d;
   --accent-strong: #96461f;
+  --accent-soft: rgba(196, 95, 45, 0.12);
   --line: rgba(84, 63, 47, 0.12);
   --shadow: 0 20px 50px rgba(73, 46, 26, 0.12);
   --font-sans: 'Avenir Next', 'Segoe UI', 'Trebuchet MS', sans-serif;
@@ -44,12 +45,17 @@ body {
 
 body,
 button,
-input {
+input,
+select {
   font-family: var(--font-sans);
 }
 
 #root {
   min-height: 100vh;
+}
+
+a {
+  color: inherit;
 }
 
 img,
